@@ -1,4 +1,8 @@
+
 # Brorson Pollen Drawings
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24828302.svg)](https://doi.org/10.5281/zenodo.24828302)
+[![CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Background
 
@@ -19,7 +23,7 @@ The dataset contains:
 
 The purpose of this dataset is to preserve Brorson’s scientific and artistic contributions while making the material accessible for future research, education and digital analysis.
 
-## Dataset Contents
+## Dataset Contents on Zenodo
 
 | File | Description |
 |---|---|
@@ -32,19 +36,23 @@ The image archive is approximately 1.18 GiB compressed and 4.54 GiB when extract
 
 ## Download
 
-The complete dataset is archived on Zenodo and is freely available for download.
+The complete dataset is permanently archived on Zenodo and is freely available for download.
 
 **[Download the complete dataset on Zenodo](https://doi.org/10.5281/zenodo.24828302)**
 
 The image archive and Excel database can be downloaded independently. No installation of Git or Git Large File Storage (Git LFS) is required.
 
-The associated GitHub repository is available at:
+This GitHub repository serves as the associated project homepage and documentation repository. The accompanying Excel database is available on both GitHub and Zenodo, while the complete collection of high-resolution TIFF images is hosted on Zenodo.
 
-https://github.com/AmalieHvid/Brorson-Pollen-Drawings
+### Download Links
+
+- [Complete dataset – latest version](https://doi.org/10.5281/zenodo.24828302)
+- [Complete dataset – version 1.0](https://doi.org/10.5281/zenodo.24828303)
+- [Download Excel database directly](https://raw.githubusercontent.com/AmalieHvid/Brorson-Pollen-Drawings/main/Database%20of%20Pollendrawings.xlsx)
 
 ## Citation and Attribution
 
-When using, reproducing, modifying or building upon this dataset, users are required to acknowledge Børge Brorson-Christensen as the creator of the original pollen drawings and cite the original scientific publication listed below.
+When using, reproducing, modifying or building upon this dataset, users are expected to acknowledge Børge Brorson-Christensen as the creator of the original pollen drawings, cite the original scientific publication listed below and provide a reference to the associated GitHub repository.
 
 The digitised dataset has been made available to facilitate access to Brorson’s original work. Citation of the Zenodo dataset or the associated GitHub repository does not replace citation of the original scientific publication.
 
@@ -56,6 +64,12 @@ DOI: https://doi.org/10.1016/j.revpalbo.2018.09.006
 
 Full article: https://www.sciencedirect.com/science/article/pii/S0034666718300733
 
+### Repository Reference
+
+When using the digitised material, please also provide a reference to the associated GitHub repository:
+
+https://github.com/AmalieHvid/Brorson-Pollen-Drawings
+
 ### Digital Dataset Reference
 
 The following reference may additionally be used to identify the specific version of the digitised dataset used and to support scientific reproducibility.
@@ -66,9 +80,7 @@ Version-specific DOI: https://doi.org/10.5281/zenodo.24828303
 
 All versions: https://doi.org/10.5281/zenodo.24828302
 
-### Associated GitHub Repository
-
-https://github.com/AmalieHvid/Brorson-Pollen-Drawings
+The dataset reference is supplementary and does not replace citation of the original scientific publication.
 
 ## Acknowledgements
 
@@ -87,6 +99,6 @@ This licence permits sharing, reproduction and adaptation of the licensed materi
 
 Any modifications to the original material must be indicated when redistributed.
 
-Users are expected to follow the scientific citation requirements outlined in the Citation and Attribution section above, in addition to complying with the attribution requirements of CC BY 4.0.
+Users are expected to follow the scientific citation practices outlined in the Citation and Attribution section above, in addition to complying with the attribution requirements of CC BY 4.0.
 
-The full licence text is available in the `LICENSE` file.
+The full licence text is available in the [LICENSE](./LICENSE) file.
