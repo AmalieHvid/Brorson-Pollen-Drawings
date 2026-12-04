@@ -1,0 +1,12 @@
+# Research images hosted on Zenodo
+/Pollen_pictures/
+*.tif
+*.tiff
+*.zip
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Excel temporary files
+~$*.xlsx
